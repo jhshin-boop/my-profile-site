@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="JYEJYE 프로필 일러스트">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <!-- 몸통 -->
+  <path d="M70 400 C70 295 130 252 200 252 C270 252 330 295 330 400 Z" fill="#ffffff" fill-opacity="0.95"/>
+  <!-- 목 -->
+  <rect x="180" y="218" width="40" height="44" rx="16" fill="#ffffff" fill-opacity="0.95"/>
+  <!-- 얼굴 -->
+  <ellipse cx="200" cy="165" rx="66" ry="72" fill="#ffffff"/>
+  <!-- 머리카락 -->
+  <path d="M132 160 C124 92 166 78 204 80 C250 82 278 110 268 162 C256 128 226 112 196 116 C170 120 146 134 132 160 Z" fill="#1e1b4b" fill-opacity="0.9"/>
+  <!-- 눈 -->
+  <circle cx="178" cy="172" r="5" fill="#1e1b4b"/>
+  <circle cx="222" cy="172" r="5" fill="#1e1b4b"/>
+  <!-- 미소 -->
+  <path d="M184 198 Q200 212 216 198" fill="none" stroke="#4c1d95" stroke-width="4" stroke-linecap="round"/>
+</svg>

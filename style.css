@@ -1,0 +1,86 @@
+/* Tailwind CDN으로 처리하기 어려운 부분만 작성 */
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #bfdbfe; /* blue-200 */
+  color: #1e3a8a;            /* blue-900 */
+}
+
+/* 스크롤 시 섹션 fade-in */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* 헤더 스크롤 시 그림자 */
+#header.is-scrolled {
+  box-shadow: 0 4px 24px -8px rgba(37, 99, 235, 0.15);
+}
+
+/* 현재 섹션 네비 활성 표시 */
+.nav-link {
+  position: relative;
+}
+
+.nav-link.is-active {
+  color: #2563eb; /* blue-600 */
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: #2563eb;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.nav-link.is-active::after {
+  transform: scaleX(1);
+}
+
+/* 이메일 타이핑 커서 */
+.typed-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  background: #2563eb; /* blue-600 */
+  animation: blink 1s steps(1) infinite;
+}
+
+.typed-cursor.is-done {
+  display: none;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* 사용자가 모션 축소를 설정한 경우 애니메이션 비활성화 */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
